@@ -1,0 +1,12 @@
+{
+    "jw_online_url": "",
+    "info_platform_url": "",
+    "crawl_jw_online": true,
+    "crawl_info_platform": true,
+    "filter_important": true,
+    "important_types": ["竞赛通知", "选课通知", "考试通知", "奖学金通知"],
+    "competition_keywords": ["竞赛", "比赛", "挑战杯", "学科竞赛", "创新大赛", "创业大赛"],
+    "course_selection_keywords": ["选课", "退课", "补选", "选课系统", "选课通知", "课程调整"],
+    "exam_keywords": ["考试", "四六级", "考研", "期末", "期中", "重修", "补考"],
+    "scholarship_keywords": ["奖学金", "助学金", "奖励", "资助", "补贴"]
+}

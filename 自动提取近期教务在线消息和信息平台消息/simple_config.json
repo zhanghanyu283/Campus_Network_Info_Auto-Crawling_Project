@@ -1,0 +1,12 @@
+{
+  "jw_online_url": "https://jwxt.your_school.edu.cn",
+  "info_platform_url": "https://info.your_school.edu.cn",
+  "crawl_jw_online": true,
+  "crawl_info_platform": false,
+  "filter_important": true,
+  "important_types": ["竞赛通知", "选课通知", "考试通知", "奖学金通知"],
+  "competition_keywords": ["竞赛", "比赛", "挑战杯"],
+  "course_selection_keywords": ["选课", "退课", "补选"],
+  "exam_keywords": ["考试", "四六级", "考研"],
+  "scholarship_keywords": ["奖学金", "助学金"]
+}
