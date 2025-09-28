@@ -18,8 +18,8 @@ import socket
 from datetime import datetime, timedelta
 import sys
 
-import requests
-from bs4 import BeautifulSoup
+import requests     # 这里的requests是获取教务在线网页内容的库，是很重要的库。
+from bs4 import BeautifulSoup     #漂亮的汤就是解析获取的内容的
 import pandas as pd
 from selenium import webdriver
 from selenium.webdriver.chrome.options import Options
@@ -194,9 +194,8 @@ class EduInfoCrawler:
                 return []
             
             logger.info(f"开始抓取教务在线信息: {self.jw_online_url}")
-            response = requests.get(self.jw_online_url, timeout=30)
-            response.raise_for_status()
-            
+            response = requests.get(self.jw_online_url, timeout=30)  # 这里就是调用requests库，发送HTTP GET请求获取教务在线网页，设置了30秒的超时
+            response.raise_for_status() # 检查请求是否成功
             soup = BeautifulSoup(response.text, 'html.parser')
             
             # 这里需要根据实际的网页结构调整选择器
